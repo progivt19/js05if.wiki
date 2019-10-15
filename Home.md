@@ -10,7 +10,7 @@
     C:\Users\Student> node
     Welcome to Node.js v12.11.1.
     Type ".help" for more information.
-    > x = 5
+    > var x = 5;
     5
     > x*x
     25
